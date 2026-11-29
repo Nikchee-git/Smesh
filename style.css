@@ -71,6 +71,7 @@ main article p {
     text-align-last: center;
     letter-spacing: 1px;
     color: #333;
+    font-style: italic;
 }
 
 main figure {
@@ -78,6 +79,33 @@ main figure {
     justify-content: space-between;
     align-items: center;
     gap: 16px;
+}
+
+.line {
+  border: none;        /* убираем стандартную рамку */
+  height: 20px;         /* толщина полоски */
+  background: #f4a460;    /* цвет */
+  margin: 20px 0;      /* отступы сверху/снизу */
+}
+
+.text{
+    max-width: 1200px;
+    font-style: normal;
+    text-align-last: left;
+    text-indent: 2em;
+    margin: 10px auto;
+}
+
+.map{
+  display: block;          /* убирает baseline-зазор + позволяет margin: auto */
+  width: 100%;
+  height: auto; 
+  max-width: 1000px;
+  margin: 0 auto;          /* центрирование работает и без родителя */
+  aspect-ratio: 16 / 9;
+  border: 0;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
 .gallery {
