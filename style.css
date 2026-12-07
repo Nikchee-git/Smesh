@@ -117,6 +117,7 @@ main figure {
 }
 
 .gallery figure {
+    width: 75%;
     position: relative;
     overflow: hidden;
     border-radius: 8px;
@@ -241,6 +242,9 @@ footer {
     video {
         width: 90%;             /* было 75% — на планшете лучше чуть шире */
     }
+    .gallery figure {
+        width: 90%;
+    }
 }
 
 @media (max-width: 480px) {
@@ -266,8 +270,7 @@ footer {
         filter: brightness(1.1);
     }
     .gallery figure {
-        display: block;        /* ← ключевое */
-        width: 100%;
+        display: block;
     }
     footer p{
         font-size: 12px;
@@ -279,5 +282,8 @@ footer {
     .header h1 {
         font-size: 26px;        /* было 42px */
         padding: 0 12px;
+    }
+        .gallery figure {
+        width: 100%;
     }
 }
